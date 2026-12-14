@@ -4,182 +4,219 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Olamide Ogunade — Painter</title>
-  <meta name="description" content="Olamide Ogunade is a Nigerian figurative painter working in charcoal and acrylic on canvas. Portraits of stillness, memory and tenderness, suspended among floating bubbles." />
+  <meta name="description" content="Olamide Ogunade is a Nigerian figurative painter based in Lagos, working in charcoal and acrylic on canvas. Portraits of stillness, memory and tenderness, suspended among floating bubbles." />
   <meta property="og:title" content="Olamide Ogunade — Painter" />
   <meta property="og:description" content="Figurative paintings in charcoal and acrylic on canvas. Stillness, memory and fragile states, rendered in colour." />
   <meta property="og:image" content="images/ada-in-blue.jpg" />
   <meta property="og:type" content="website" />
-  <meta name="theme-color" content="#f4efe6" />
+  <meta name="theme-color" content="#11100e" />
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
-<body>
-  <div class="bubbles" aria-hidden="true"></div>
+<body class="is-loading">
 
-  <header class="nav" id="top">
-    <a href="#top" class="nav__logo">Olamide Ogunade</a>
-    <button class="nav__toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
-      <span></span><span></span>
-    </button>
-    <nav id="nav-links" class="nav__links">
-      <a href="#work">Work</a>
-      <a href="#about">About</a>
-      <a href="#in-space">In Space</a>
-      <a href="#contact">Contact</a>
+  <!-- Loader -->
+  <div class="loader" aria-hidden="true">
+    <div class="loader__name">
+      <span class="loader__line"><span>Olamide</span></span>
+      <span class="loader__line"><em>Ogunade</em></span>
+    </div>
+    <span class="loader__note">Charcoal &amp; acrylic on canvas</span>
+  </div>
+
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- Frame -->
+  <header class="frame">
+    <a href="#top" class="frame__mark">Olamide <em>Ogunade</em></a>
+    <nav class="frame__nav" aria-label="Primary">
+      <a href="#works">Works</a>
+      <a href="#artist">Artist</a>
+      <a href="#index">Index</a>
+      <a href="#insitu">In Situ</a>
     </nav>
+    <a href="#contact" class="frame__cta">Enquire</a>
+    <button class="frame__menu" aria-expanded="false" aria-controls="overlay">
+      <span class="frame__menu-label">Menu</span>
+    </button>
   </header>
+
+  <!-- Full-screen menu (mobile) -->
+  <div class="overlay" id="overlay" hidden>
+    <nav class="overlay__nav" aria-label="Menu">
+      <a href="#works"><span>01</span>Works</a>
+      <a href="#artist"><span>02</span>Artist</a>
+      <a href="#index"><span>03</span>Index</a>
+      <a href="#insitu"><span>04</span>In Situ</a>
+      <a href="#contact"><span>05</span>Enquire</a>
+    </nav>
+    <p class="overlay__foot">Lagos, Nigeria · <a href="https://www.instagram.com/olamideogunade/" target="_blank" rel="noopener">Instagram</a></p>
+  </div>
 
   <main>
     <!-- HERO -->
-    <section class="hero">
-      <div class="hero__text reveal">
-        <p class="eyebrow">Figurative painter · Lagos, Nigeria</p>
-        <h1 class="hero__title">
-          Painting is not only about creating an image.
-          <em>It is about preserving a feeling.</em>
-        </h1>
-        <p class="hero__lede">
-          Portraits in charcoal and acrylic on canvas — quiet interiors, blooming
-          flowers and floating bubbles that hold fragile states of emotion,
-          memory and identity.
-        </p>
-        <div class="hero__cta">
-          <a href="#work" class="btn btn--dark">View the work</a>
-          <a href="#contact" class="btn btn--ghost">Enquiries</a>
+    <section class="hero" id="top">
+      <div class="hero__bubbles" aria-hidden="true"></div>
+      <div class="hero__meta">
+        <span>Figurative Painter</span>
+        <span>Lagos, Nigeria</span>
+        <span>Works 2024 — 2026</span>
+      </div>
+
+      <h1 class="hero__name">
+        <span class="hero__line hero__line--1"><span>Olamide</span></span>
+        <span class="hero__line hero__line--2"><em>Ogunade</em></span>
+      </h1>
+
+      <figure class="hero__plate">
+        <img src="images/held-by-hope-hero.jpg" alt="Held by Hope: portrait of a woman in an orange leather cap and blue vest against a magenta room" fetchpriority="high" />
+        <figcaption><em>Held by Hope</em>, 2026</figcaption>
+      </figure>
+
+      <div class="hero__foot">
+        <p>Portraits of stillness, memory and tenderness, held between charcoal and colour.</p>
+        <a href="#statement" class="hero__scroll"><span>Scroll</span><i></i></a>
+      </div>
+    </section>
+
+    <!-- STATEMENT -->
+    <section class="statement" id="statement">
+      <p class="statement__label">Artist’s statement</p>
+      <blockquote class="statement__text" data-words>
+        Painting is not only about creating an image. It is about preserving a feeling.
+      </blockquote>
+      <p class="statement__sig">Olamide Ogunade</p>
+    </section>
+
+    <!-- WORKS: horizontal exhibition wall -->
+    <section class="exhibit" id="works" aria-label="Selected works">
+      <div class="exhibit__sticky">
+        <div class="exhibit__head">
+          <p>Selected Works</p>
+          <p class="exhibit__count"><span id="ex-current">01</span> / <span id="ex-total">07</span></p>
         </div>
-      </div>
-      <figure class="hero__art reveal">
-        <img src="images/ada-in-blue.jpg" alt="Ada In Blue — a woman in a deep blue dress seated among pink peonies on a teal ground, with painted bubbles" fetchpriority="high" />
-        <figcaption><span>Ada In Blue</span>, 2024</figcaption>
-      </figure>
-    </section>
-
-    <!-- MARQUEE -->
-    <div class="marquee" aria-hidden="true">
-      <div class="marquee__track">
-        <span>Charcoal &amp; acrylic on canvas</span><span>✦</span>
-        <span>Stillness</span><span>✦</span>
-        <span>Memory</span><span>✦</span>
-        <span>Presence</span><span>✦</span>
-        <span>#bubbles</span><span>✦</span>
-        <span>Charcoal &amp; acrylic on canvas</span><span>✦</span>
-        <span>Stillness</span><span>✦</span>
-        <span>Memory</span><span>✦</span>
-        <span>Presence</span><span>✦</span>
-        <span>#bubbles</span><span>✦</span>
-      </div>
-    </div>
-
-    <!-- WORK -->
-    <section class="section" id="work">
-      <div class="section__head reveal">
-        <p class="eyebrow">01 — Selected Works</p>
-        <h2>Paintings</h2>
-        <p class="section__intro">Click any work to see it larger, with notes from the studio.</p>
-      </div>
-
-      <div class="grid" id="grid">
-        <!-- Cards are rendered by script.js from the WORKS list -->
+        <div class="exhibit__track" id="track">
+          <div class="exhibit__intro">
+            <p class="eyebrow">Exhibition</p>
+            <h2>Fragile<br /><em>States</em></h2>
+            <p>Seven paintings, 2024–2026. The bubbles, always present, stand for what is suspended but never permanent: emotions, expectations, identities.</p>
+          </div>
+          <!-- plates rendered by script.js -->
+        </div>
+        <div class="exhibit__progress"><span id="ex-bar"></span></div>
       </div>
     </section>
 
-    <!-- ABOUT -->
-    <section class="section about" id="about">
-      <figure class="about__img reveal">
-        <img src="images/artist-studio.jpg" alt="Olamide Ogunade painting at an easel in the studio, surrounded by jars of paint" loading="lazy" />
-        <figcaption>In the studio</figcaption>
-      </figure>
-      <div class="about__text reveal">
-        <p class="eyebrow">02 — About</p>
-        <h2>Olamide Ogunade</h2>
-        <p class="lead">
-          Olamide Ogunade is a Nigerian painter based in Lagos. Working in
-          charcoal and acrylic on canvas, he paints figures held in moments of
-          stillness: seated, leaning into one another, looking back at us.
-        </p>
-        <p>
-          The skin is drawn in charcoal; the clothes, flowers and patterned rooms
-          around the figures are in bright colour. Floating through every
-          composition are his signature bubbles. <em>“The bubbles, as always,
-          reflect fragile states — emotions, expectations, identities —
-          suspended, but never permanent.”</em>
-        </p>
-        <p>
-          His work moves through themes of introspection, family, tenderness,
-          resilience and hope. <em>“In the studio, every detail has a reason.
-          Layer by layer, colour meets charcoal, texture meets emotion, and an
-          idea slowly becomes a physical presence.”</em>
-        </p>
+    <!-- ARTIST -->
+    <section class="artist" id="artist">
+      <div class="artist__media">
+        <figure class="artist__img">
+          <img src="images/artist-studio.jpg" alt="Olamide Ogunade painting at an easel in the studio, jars of paint in the foreground" loading="lazy" />
+        </figure>
+        <p class="artist__caption">The artist in the studio, Lagos</p>
+      </div>
+      <div class="artist__body">
+        <p class="eyebrow">The Artist</p>
+        <h2 class="artist__title">Colour meets charcoal, <em>texture meets emotion.</em></h2>
+        <div class="artist__cols">
+          <p>
+            Olamide Ogunade is a Nigerian painter based in Lagos. Working in charcoal
+            and acrylic on canvas, he paints figures held in moments of stillness:
+            seated, leaning into one another, looking back at the viewer.
+          </p>
+          <p>
+            The skin is drawn in charcoal; the clothes, blooms and patterned rooms
+            around it are in bright colour. Through every composition float his
+            signature bubbles, which reflect fragile states: suspended, but never permanent.
+          </p>
+          <p>
+            His work moves through introspection, family, tenderness, resilience
+            and hope. “In the studio, every detail has a reason. Layer by layer, an
+            idea slowly becomes a physical presence.”
+          </p>
+        </div>
 
-        <dl class="facts">
-          <div><dt>Based</dt><dd>Lagos, Nigeria</dd></div>
-          <div><dt>Medium</dt><dd>Charcoal &amp; acrylic on canvas</dd></div>
-          <div><dt>Recognition</dt><dd><em>Sister’s Love</em>, shortlisted in South Africa, 2026</dd></div>
+        <dl class="label">
+          <div><dt>Nationality</dt><dd>Nigerian</dd></div>
+          <div><dt>Lives &amp; works</dt><dd>Lagos</dd></div>
+          <div><dt>Medium</dt><dd>Charcoal and acrylic on canvas</dd></div>
+          <div><dt>Recognition</dt><dd><em>Sister’s Love</em>: shortlisted, South Africa, 2026</dd></div>
         </dl>
       </div>
     </section>
 
-    <!-- IN SPACE -->
-    <section class="section" id="in-space">
-      <div class="section__head reveal">
-        <p class="eyebrow">03 — In Space</p>
-        <h2>From the studio to lived spaces</h2>
-        <p class="section__intro">
-          “Seeing them transition from the studio into a lived space is always a
-          shift… the work begins to breathe differently.”
-        </p>
+    <!-- INDEX -->
+    <section class="index" id="index">
+      <div class="index__head">
+        <p class="eyebrow">Catalogue</p>
+        <h2>Index of <em>Works</em></h2>
       </div>
-      <div class="space">
-        <figure class="space__item space__item--wide reveal">
+      <div class="index__table" role="list" id="index-list">
+        <!-- rows rendered by script.js -->
+      </div>
+      <img class="index__preview" id="index-preview" alt="" aria-hidden="true" />
+    </section>
+
+    <!-- IN SITU -->
+    <section class="insitu" id="insitu">
+      <div class="insitu__head">
+        <p class="eyebrow">In Situ</p>
+        <h2>The work begins to <em>breathe differently</em></h2>
+        <p>“Seeing them transition from the studio into a lived space is always a shift.”</p>
+      </div>
+      <div class="insitu__grid">
+        <figure class="insitu__a">
           <img src="images/diptych-installed.jpg" alt="The diptych In His Embrace and Big Sister hanging above a dining table" loading="lazy" />
-          <figcaption><em>In His Embrace</em> × <em>Big Sister</em>, installed</figcaption>
+          <figcaption><span>i.</span> <em>In His Embrace</em> × <em>Big Sister</em>, in a private home</figcaption>
         </figure>
-        <figure class="space__item reveal">
-          <img src="images/ada-in-blue-exhibited.jpg" alt="A visitor looking at Ada In Blue hanging on a gallery wall" loading="lazy" />
-          <figcaption><em>Ada In Blue</em> on the wall</figcaption>
+        <figure class="insitu__b">
+          <img src="images/ada-in-blue-exhibited.jpg" alt="A visitor looking at Ada In Blue on a gallery wall" loading="lazy" />
+          <figcaption><span>ii.</span> <em>Ada In Blue</em>, on view</figcaption>
         </figure>
-        <figure class="space__item reveal">
+        <figure class="insitu__c">
           <img src="images/presence-of-silence-exhibited.jpg" alt="The Presence of Silence, framed, leaning against a gallery wall" loading="lazy" />
-          <figcaption><em>The Presence of Silence</em>, framed</figcaption>
+          <figcaption><span>iii.</span> <em>The Presence of Silence</em>, framed</figcaption>
         </figure>
       </div>
     </section>
 
     <!-- CONTACT -->
     <section class="contact" id="contact">
-      <div class="contact__inner reveal">
-        <p class="eyebrow">04 — Contact</p>
-        <h2>For enquiries, acquisitions &amp; commissions</h2>
-        <p>Reach out directly. Olamide responds to collectors, galleries and curators.</p>
-        <div class="contact__links">
-          <a class="btn btn--light" href="https://wa.me/2348057184326" target="_blank" rel="noopener">WhatsApp</a>
-          <a class="btn btn--outline" href="https://www.instagram.com/olamideogunade/" target="_blank" rel="noopener">Instagram @olamideogunade</a>
-        </div>
+      <p class="eyebrow">Enquiries · Acquisitions · Commissions</p>
+      <a class="contact__big" href="https://wa.me/2348057184326" target="_blank" rel="noopener">
+        <span>Begin a</span> <em>conversation</em> <i aria-hidden="true">↗</i>
+      </a>
+      <div class="contact__row">
+        <a href="https://wa.me/2348057184326" target="_blank" rel="noopener"><span>WhatsApp</span>+234 805 718 4326</a>
+        <a href="https://www.instagram.com/olamideogunade/" target="_blank" rel="noopener"><span>Instagram</span>@olamideogunade</a>
+        <p><span>Studio</span>Lagos, Nigeria</p>
       </div>
     </section>
   </main>
 
   <footer class="footer">
-    <span>© <span id="year"></span> Olamide Ogunade. All works are copyright of the artist.</span>
+    <span>© <span id="year"></span> Olamide Ogunade</span>
+    <span>All works © the artist</span>
     <a href="#top">Back to top ↑</a>
   </footer>
 
-  <!-- LIGHTBOX -->
-  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lb-title" hidden>
-    <button class="lightbox__close" aria-label="Close">×</button>
-    <button class="lightbox__nav lightbox__nav--prev" aria-label="Previous work">←</button>
-    <button class="lightbox__nav lightbox__nav--next" aria-label="Next work">→</button>
-    <div class="lightbox__body">
-      <div class="lightbox__img"><img id="lb-img" alt="" /></div>
-      <div class="lightbox__info">
-        <p class="eyebrow" id="lb-count"></p>
-        <h3 id="lb-title"></h3>
-        <p class="lightbox__meta" id="lb-meta"></p>
-        <p class="lightbox__desc" id="lb-desc"></p>
-      </div>
+  <!-- VIEWING ROOM -->
+  <div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-labelledby="v-title" hidden>
+    <div class="viewer__img"><img id="v-img" alt="" /></div>
+    <aside class="viewer__info">
+      <p class="viewer__no" id="v-no"></p>
+      <h3 id="v-title"></h3>
+      <dl class="viewer__meta" id="v-meta"></dl>
+      <p class="viewer__text" id="v-text"></p>
+      <a class="viewer__enquire" href="https://wa.me/2348057184326" target="_blank" rel="noopener">Enquire about this work ↗</a>
+    </aside>
+    <div class="viewer__controls">
+      <button class="viewer__prev" aria-label="Previous work">Prev</button>
+      <button class="viewer__next" aria-label="Next work">Next</button>
+      <button class="viewer__close" aria-label="Close">Close</button>
     </div>
   </div>
 
